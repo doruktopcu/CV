@@ -1,6 +1,6 @@
 # Doruk Topcu - Interactive CV & Portfolio Hub
 
-> **Computer Engineering PhD Candidate @ Hacettepe University** | **ML & Bioinformatics Researcher** | **AWS Machine Learning Specialist** | **QA & Scrum Master**
+> **Computer Engineering PhD Candidate @ Hacettepe University** | **Machine Learning for Genetic & Biomedical Data** | **IEEE-Published Researcher** | **Software Engineer (QA & Scrum)**
 
 Welcome to my personal interactive portfolio and academic CV page, optimized for GitHub Pages.
 
@@ -12,9 +12,9 @@ Welcome to my personal interactive portfolio and academic CV page, optimized for
 - **Theme Switcher**: Instant dark/light mode toggle with preference persistence.
 - **Command Palette (`Ctrl + K` / `Cmd + K`)**: Instant search overlay allowing visitors to search across projects, skills, certifications, and publications.
 - **Featured Journal Publication**: IEEE TCBB 2026 paper (*ASAP-ML: Antibiotic Susceptibility and Antibiogram Prediction With Machine Learning Methods*) with DOI links and one-click BibTeX citation copy.
-- **Dual Interactive Timeline**: Switch seamlessly between Work Experience (Flatiron Software QA & Scrum Master) and Academic Degrees (PhD, MS, Associate Degree, Mathematics BS).
+- **Dual Interactive Timeline**: Switch seamlessly between Work Experience (Software Engineer, QA & Scrum Master at Flatiron Software and Snapshot AI) and Academic Degrees (PhD, MS, Associate Degree, Mathematics BS).
 - **Categorized Projects Showcase**: Real-time keyword search and category filtering for personal GitHub projects and published browser extensions (Chrome Extensions, Firefox Add-ons, ML & Bioinformatics, Vision & Perception).
-- **28+ Industry Certifications Gallery**: AWS Machine Learning Specialty, Claude Certified Architect, Google Cloud Digital Leader, AWS Solutions Architect Associate, Meta Front-End, and more.
+- **Certifications Gallery**: 5 professional certifications (AWS Machine Learning Specialty, AWS Solutions Architect Associate, AWS Cloud Practitioner, Claude Certified Architect, Google Cloud Digital Leader) plus course certificates.
 
 ---
 

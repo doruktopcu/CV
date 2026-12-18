@@ -110,8 +110,8 @@ const PROJECTS_DATA = [
     title: "MissVarPath Missense Predictor",
     category: "bioinformatics",
     categoryLabel: "ML & Bioinformatics",
-    description: "Missense variant pathogenicity predictor utilizing OpenCravat and ClinVar data pipelines for genomic mutation impact scoring.",
-    tags: ["Genomics", "ClinVar", "OpenCravat", "Python", "Variant Analysis"],
+    description: "Missense variant pathogenicity classifier on ClinVar variants annotated with OpenCRAVAT (LightGBM). I advised team ClariGen to the semi-finals of Teknofest AI in Health (report score 91.5; finalist cut-off 93) and led a two-round leakage audit showing how much of a near-perfect F1 (0.990) came from leakage and label circularity. Paper in preparation.",
+    tags: ["Genomics", "ClinVar", "OpenCravat", "Python", "Variant Analysis", "Teknofest Semi-finalist", "LightGBM", "Data Leakage Audit"],
     github: "https://github.com/doruktopcu/MissVarPath-Missense-Detection"
   },
   {
@@ -173,14 +173,14 @@ const CERTIFICATIONS_DATA = [
   {
     title: "AWS Certified Machine Learning – Specialty",
     provider: "Amazon Web Services (AWS)",
-    date: "Issued Aug 2025",
+    date: "Issued Aug 2025 · Expires Aug 2028",
     category: "aws",
     credlyId: "d69137e2-59d9-4847-987d-1ed79c8a7c08"
   },
   {
     title: "AWS Certified Solutions Architect – Associate",
     provider: "Amazon Web Services (AWS)",
-    date: "Issued Aug 2023 · ID: YMX5G031WM4EQ6C9",
+    date: "Issued Aug 2023 · Expires Aug 2027 · ID: YMX5G031WM4EQ6C9",
     category: "aws",
     credlyId: "f6a41f4d-8bf2-466a-89ee-42c7375965c2"
   },
@@ -194,7 +194,7 @@ const CERTIFICATIONS_DATA = [
   {
     title: "AWS Certified Cloud Practitioner",
     provider: "Amazon Web Services (AWS)",
-    date: "Issued Jun 2023 · ID: 4VCKYD1CV1V4QRKL",
+    date: "Issued Jun 2023 · Expires Jul 2029 · ID: 4VCKYD1CV1V4QRKL",
     category: "aws",
     credlyId: "6bf63baa-b381-4214-940e-8f119285bb32"
   },
